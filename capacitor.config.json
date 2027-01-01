@@ -1,0 +1,6 @@
+{
+  "appId": "com.washedup.survival",
+  "appName": "Washed Up",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
